@@ -1,0 +1,423 @@
+{
+ "id": "voyager-power",
+ "title": "Voyager 1 is running out of power. Here's how it ends",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead_in": 0.15,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "L1",
+   "gap": 0.26,
+   "text": "Voyager {One|1} / is running out / of power. / Here's how / it ends."
+  },
+  {
+   "id": "L2",
+   "gap": 0.3,
+   "text": "It runs on / the heat / of decaying / plutonium."
+  },
+  {
+   "id": "L3",
+   "gap": 0.3,
+   "text": "And every year, / it loses / about {four|4} watts."
+  },
+  {
+   "id": "L4",
+   "gap": 0.3,
+   "text": "So NASA / keeps switching off / its science / instruments."
+  },
+  {
+   "id": "L5",
+   "gap": 0.3,
+   "text": "It launched / in {nineteen seventy-seven|1977} / with {ten|10} / of them."
+  },
+  {
+   "id": "L6",
+   "gap": 0.3,
+   "text": "This April, / its particle detector / went dark. / Only {two|2} / are still on."
+  },
+  {
+   "id": "L7",
+   "gap": 0.3,
+   "text": "Then in September, / engineers tried / a risky swap / they called / the Big Bang."
+  },
+  {
+   "id": "L8",
+   "gap": 0.3,
+   "text": "They turned off / {three|3} devices / at once, / and switched on / lower-power backups."
+  },
+  {
+   "id": "L9",
+   "gap": 0.3,
+   "text": "Without it, / another instrument / could have died / by summer {twenty twenty-seven.|2027.}"
+  },
+  {
+   "id": "L10",
+   "gap": 0.34,
+   "text": "NASA hopes / at least one / keeps running / into the {twenty-thirties.|2030s.}"
+  },
+  {
+   "id": "L11",
+   "gap": 0.0,
+   "text": "Follow for / part {five:|5:} / where Voyager / drifts / after it goes silent."
+  }
+ ],
+ "assets": {
+  "inter": "PIA17462.jpg",
+  "rtg": "PIA25782.jpg",
+  "model": "PIA14111.jpg",
+  "instr": "PIA22915.jpg",
+  "build": "PIA21477.jpg",
+  "craft": "PIA17049.jpg",
+  "dish": "PIA23682.jpg",
+  "persp": "PIA23681.jpg",
+  "dsn": "PIA26147.jpg",
+  "map": "PIA17046.jpg"
+ },
+ "shots": [
+  {
+   "at": "0",
+   "kind": "image",
+   "src": "inter",
+   "from": {
+    "c": [
+     0.68,
+     0.36
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.68,
+     0.36
+    ],
+    "zoom": 1.15
+   },
+   "tags": [
+    {
+     "at": "-0.25",
+     "label": "VOYAGER 1 \u00b7 2026",
+     "value": "LOW POWER"
+    }
+   ]
+  },
+  {
+   "at": "L2",
+   "kind": "image",
+   "src": "rtg",
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "L2:plutonium",
+     "label": "POWER SOURCE",
+     "value": "PLUTONIUM-238"
+    }
+   ]
+  },
+  {
+   "at": "L3",
+   "kind": "image",
+   "src": "model",
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.62,
+    "anchor": [
+     540,
+     860
+    ]
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.7,
+    "anchor": [
+     540,
+     860
+    ]
+   },
+   "tags": [
+    {
+     "at": "L3:4",
+     "label": "POWER LOST EVERY YEAR",
+     "value": "~{v:.0f} WATTS",
+     "count": [
+      0,
+      4
+     ],
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "at": "L4",
+   "kind": "image",
+   "src": "instr",
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.36,
+    "anchor": [
+     540,
+     860
+    ]
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.39,
+    "anchor": [
+     540,
+     860
+    ]
+   },
+   "tags": [
+    {
+     "at": "L4:switching",
+     "label": "SCIENCE INSTRUMENTS",
+     "value": "SWITCHING OFF"
+    }
+   ]
+  },
+  {
+   "at": "L5",
+   "kind": "image",
+   "src": "build",
+   "from": {
+    "c": [
+     0.5,
+     0.42
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.1
+   },
+   "tags": [
+    {
+     "at": "L5:1977",
+     "label": "LAUNCHED",
+     "value": "{v:.0f}",
+     "count": [
+      1900,
+      1977
+     ],
+     "dur": 0.6
+    },
+    {
+     "at": "L5:10",
+     "label": "LAUNCHED 1977 WITH",
+     "value": "10 INSTRUMENTS"
+    }
+   ]
+  },
+  {
+   "at": "L6",
+   "kind": "image",
+   "src": "craft",
+   "stars": true,
+   "from": {
+    "c": [
+     0.42,
+     0.45
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.42,
+     0.45
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "L6:particle",
+     "label": "APRIL 2026 \u00b7 OFF",
+     "value": "PARTICLE DETECTOR"
+    },
+    {
+     "at": "L6:2",
+     "label": "VOYAGER 1 \u00b7 STILL ON",
+     "value": "{v:.0f} INSTRUMENTS",
+     "count": [
+      10,
+      2
+     ],
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "at": "L7",
+   "kind": "image",
+   "src": "dish",
+   "from": {
+    "c": [
+     0.35,
+     0.45
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.37,
+     0.43
+    ],
+    "zoom": 1.1
+   },
+   "tags": [
+    {
+     "at": "L7:Big",
+     "label": "SEPTEMBER 2026",
+     "value": "THE BIG BANG"
+    }
+   ]
+  },
+  {
+   "at": "L8",
+   "kind": "image",
+   "src": "persp",
+   "from": {
+    "c": [
+     0.42,
+     0.55
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.42,
+     0.55
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "L8:3",
+     "label": "SWAPPED AT ONCE",
+     "value": "{v:.0f} DEVICES",
+     "count": [
+      0,
+      3
+     ],
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "at": "L9",
+   "kind": "image",
+   "src": "dsn",
+   "from": {
+    "c": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.1
+   },
+   "tags": [
+    {
+     "at": "L9:summer",
+     "label": "NEXT SHUTOFF WITHOUT IT",
+     "value": "SUMMER 2027"
+    }
+   ]
+  },
+  {
+   "at": "L10",
+   "kind": "image",
+   "src": "map",
+   "dim": 0.85,
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.36,
+    "anchor": [
+     540,
+     880
+    ]
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.39,
+    "anchor": [
+     540,
+     880
+    ]
+   },
+   "tags": [
+    {
+     "at": "L10:2030s",
+     "label": "AT LEAST ONE INSTRUMENT",
+     "value": "INTO THE 2030s"
+    }
+   ]
+  },
+  {
+   "at": "L11",
+   "kind": "image",
+   "src": "inter",
+   "dim": 0.85,
+   "from": {
+    "c": [
+     0.68,
+     0.36
+    ],
+    "zoom": 1.3
+   },
+   "to": {
+    "c": [
+     0.68,
+     0.36
+    ],
+    "zoom": 1.5
+   },
+   "tags": [
+    {
+     "at": "L11:part",
+     "label": "NEXT \u00b7 PART 5",
+     "value": "AFTER THE SILENCE"
+    }
+   ],
+   "credit": "IMAGES: NASA / JPL-CALTECH"
+  }
+ ]
+}

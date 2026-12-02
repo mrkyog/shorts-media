@@ -513,7 +513,39 @@ def dot_frame(shot, f, t):
     return cv2.addWeighted(over, a, frame, 1 - a, 0)
 
 
-KINDS = {"image": image_frame, "race": race_frame, "scale": scale_frame, "dot": dot_frame}
+def star_frame(shot, f, t):
+    """Drawn starfield with one glowing star (no photo needed).
+    shot["star"] = {"p": [x, y] px, "r": [r_start, r_end] core radius px, "color": [r, g, b], "spikes": bool}"""
+    frame = space(t)
+    st = shot["star"]
+    n = max(1, shot["f1"] - shot["f0"] - 1)
+    e = ease((f - shot["f0"]) / n, shot.get("ease", "linear"))
+    r0, r1 = st.get("r", [18, 26])
+    r = (r0 + (r1 - r0) * e) * (1.0 + 0.04 * np.sin(t * 7.3))
+    x, y = st["p"]
+    col = st.get("color", [190, 215, 255])
+    a_in = ease((t - shot["t0"]) / 0.4, "out") if shot.get("fade_in", True) and shot["t0"] > 0 else 1.0
+    glow(frame, x, y, r * 4.5, col, 0.30 * a_in)
+    glow(frame, x, y, r * 1.6, col, 0.85 * a_in)
+    glow(frame, x, y, r * 0.55, (255, 255, 255), 1.8 * a_in)
+    if st.get("spikes", True):
+        sp = np.zeros((H, W), np.float32)
+        L = int(r * 14)
+        for dx, dy in ((1, 0), (0, 1)):
+            cv2.line(sp, (int(x - dx * L), int(y - dy * L)), (int(x + dx * L), int(y + dy * L)), 1.0, 3, cv2.LINE_AA)
+        yy, xx = np.mgrid[0:H, 0:W]
+        fall = np.exp(-np.sqrt((xx - x) ** 2 + (yy - y) ** 2) / (r * 3.2)).astype(np.float32)
+        sp = cv2.GaussianBlur(sp * fall, (0, 0), 2.0) * 0.9 * a_in
+        frame = np.clip(frame.astype(np.float32) + sp[..., None] * np.array(col, np.float32), 0, 255).astype(np.uint8)
+    m = (SCRIM * shot.get("dim", 0.95) * 256).astype(np.uint16)[..., None]
+    frame = ((frame.astype(np.uint16) * m) >> 8).astype(np.uint8)
+    draw_tag(frame, shot, t)
+    if shot.get("note"):
+        put(frame, shot["note"], F_MED, 24, W / 2, 1560, WHITE, 1.0, tracking=1.6, shadow=0.7, align="c", opacity=150)
+    return frame
+
+
+KINDS = {"image": image_frame, "race": race_frame, "scale": scale_frame, "dot": dot_frame, "star": star_frame}
 
 
 def render(f):

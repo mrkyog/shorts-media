@@ -1,0 +1,403 @@
+{
+ "id": "voyager2-sirius",
+ "title": "Voyager 2's 296,000-year road to Sirius",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead_in": 0.15,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "L1",
+   "gap": 0.26,
+   "text": "Voyager {Two|2} / is headed / toward Sirius, / the brightest star / in our night sky."
+  },
+  {
+   "id": "L2",
+   "gap": 0.3,
+   "text": "Launched in {nineteen seventy-seven,|1977,} / it's the only spacecraft / ever to visit / Uranus and Neptune."
+  },
+  {
+   "id": "L3",
+   "gap": 0.3,
+   "text": "It flew past Uranus / in {nineteen eighty-six,|1986,} / and Neptune / in {nineteen eighty-nine.|1989.}"
+  },
+  {
+   "id": "L4",
+   "gap": 0.3,
+   "text": "In {twenty eighteen,|2018,} / it entered / interstellar space."
+  },
+  {
+   "id": "L5",
+   "gap": 0.3,
+   "text": "In about {three hundred|300} years, / it reaches / the Oort Cloud."
+  },
+  {
+   "id": "L6",
+   "gap": 0.3,
+   "text": "In about {forty thousand|40,000} years, / it passes / {one point seven|1.7} light-years / from a star / called Ross {two forty-eight.|248.}"
+  },
+  {
+   "id": "L7",
+   "gap": 0.3,
+   "text": "And in about / {two hundred ninety-six thousand|296,000} years, / it finally / passes Sirius."
+  },
+  {
+   "id": "L8",
+   "gap": 0.3,
+   "text": "But it misses / by {four point three|4.3} light-years, / about {forty|40} trillion kilometers."
+  },
+  {
+   "id": "L9",
+   "gap": 0.34,
+   "text": "Through it all, / it still carries / the Golden Record."
+  },
+  {
+   "id": "L10",
+   "gap": 0.0,
+   "text": "Follow for / part {seven:|7:} / what Voyager {Two|2} / found at Neptune."
+  }
+ ],
+ "assets": {
+  "deep": "PIA21839.jpg",
+  "launch": "PIA21744.jpg",
+  "uranus": "PIA18182.jpg",
+  "neptune": "PIA01492.jpg",
+  "helio": "PIA17048.jpg",
+  "scale": "PIA22921.jpg",
+  "craft": "PIA17036.jpg",
+  "record": "PIA14113.jpg"
+ },
+ "shots": [
+  {
+   "at": "0",
+   "kind": "image",
+   "src": "deep",
+   "from": {
+    "c": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "-0.25",
+     "label": "VOYAGER 2 \u00b7 DESTINATION",
+     "value": "SIRIUS"
+    }
+   ]
+  },
+  {
+   "at": "L2",
+   "kind": "image",
+   "src": "launch",
+   "from": {
+    "c": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.1
+   },
+   "tags": [
+    {
+     "at": "L2:1977",
+     "label": "LAUNCHED",
+     "value": "1977"
+    },
+    {
+     "at": "L2:only",
+     "label": "ONLY SPACECRAFT TO VISIT",
+     "value": "URANUS & NEPTUNE"
+    }
+   ]
+  },
+  {
+   "at": "L3",
+   "kind": "image",
+   "src": "uranus",
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.6,
+    "anchor": [
+     540,
+     1150
+    ]
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 0.66,
+    "anchor": [
+     540,
+     1150
+    ]
+   },
+   "tags": [
+    {
+     "at": "L3:1986",
+     "label": "URANUS FLYBY",
+     "value": "1986"
+    }
+   ]
+  },
+  {
+   "at": "L3:Neptune",
+   "kind": "image",
+   "src": "neptune",
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1
+   },
+   "tags": [
+    {
+     "at": "L3:1989",
+     "label": "NEPTUNE FLYBY",
+     "value": "1989"
+    }
+   ]
+  },
+  {
+   "at": "L4",
+   "kind": "image",
+   "src": "helio",
+   "from": {
+    "c": [
+     0.52,
+     0.45
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.52,
+     0.45
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "L4:interstellar",
+     "label": "SINCE 2018",
+     "value": "INTERSTELLAR SPACE"
+    }
+   ]
+  },
+  {
+   "at": "L5",
+   "kind": "image",
+   "src": "scale",
+   "from": {
+    "c": [
+     0.6,
+     0.62
+    ],
+    "zoom": 1.4
+   },
+   "to": {
+    "c": [
+     0.64,
+     0.62
+    ],
+    "zoom": 1.45
+   },
+   "tags": [
+    {
+     "at": "L5:300",
+     "label": "OORT CLOUD ARRIVAL",
+     "value": "~{v:.0f} YEARS",
+     "count": [
+      0,
+      300
+     ],
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "at": "L6",
+   "kind": "dot",
+   "src": "scale",
+   "from": {
+    "c": [
+     0.765,
+     0.62
+    ],
+    "zoom": 1.4
+   },
+   "to": {
+    "c": [
+     0.765,
+     0.62
+    ],
+    "zoom": 1.45
+   },
+   "tags": [
+    {
+     "at": "L6:40000",
+     "label": "IN ~40,000 YEARS",
+     "value": "ROSS 248"
+    },
+    {
+     "at": "L6:17",
+     "label": "CLOSEST PASS",
+     "value": "1.7 LY"
+    }
+   ],
+   "ring": {
+    "p": [
+     0.835,
+     0.5
+    ],
+    "at": "L6:Ross",
+    "r": 60
+   }
+  },
+  {
+   "at": "L7",
+   "kind": "image",
+   "src": "craft",
+   "from": {
+    "c": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "L7:296000",
+     "label": "SIRIUS FLYBY IN",
+     "value": "~{v:,.0f} YEARS",
+     "count": [
+      0,
+      296000
+     ],
+     "dur": 0.8
+    }
+   ],
+   "stars": true
+  },
+  {
+   "at": "L8",
+   "kind": "image",
+   "src": "deep",
+   "from": {
+    "c": [
+     0.16,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.16,
+     0.5
+    ],
+    "zoom": 1.12
+   },
+   "tags": [
+    {
+     "at": "L8:43",
+     "label": "MISSES SIRIUS BY",
+     "value": "4.3 LIGHT-YEARS"
+    },
+    {
+     "at": "L8:40",
+     "label": "ABOUT",
+     "value": "40 TRILLION KM"
+    }
+   ]
+  },
+  {
+   "at": "L9",
+   "kind": "image",
+   "src": "record",
+   "from": {
+    "c": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.0
+   },
+   "to": {
+    "c": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.1
+   },
+   "tags": [
+    {
+     "at": "L9:Golden",
+     "label": "STILL ON BOARD",
+     "value": "THE GOLDEN RECORD"
+    }
+   ],
+   "dim": 0.72
+  },
+  {
+   "at": "L10",
+   "kind": "image",
+   "src": "neptune",
+   "from": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2
+   },
+   "to": {
+    "c": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.35
+   },
+   "tags": [
+    {
+     "at": "L10:part",
+     "label": "NEXT \u00b7 PART 7",
+     "value": "VOYAGER 2 AT NEPTUNE"
+    }
+   ],
+   "dim": 0.85,
+   "credit": "IMAGES: NASA / JPL-CALTECH"
+  }
+ ]
+}
